@@ -1,0 +1,39 @@
+{
+  "users": [
+    {
+      "id": "u-admin",
+      "email": "admin@chumcred.com",
+      "role": "admin",
+      "passwordHash": "$2a$08$43pAmjOBjAJWFw26cKy6z.5Ulzy781RkO/iSzVOhUYOu.X4j6CUAe"
+    },
+    {
+      "id": "u-user",
+      "email": "user@chumcred.com",
+      "role": "user",
+      "passwordHash": "$2a$08$LzqIy5EQPddUXu70oj0a3uYn6J7tygSd7NnxevIZocTROT5CnSfv."
+    }
+  ],
+  "courses": [
+    {
+      "id": "c-1",
+      "title": "AI for Business Basics",
+      "summary": "Foundations, prompts, workflows"
+    },
+    {
+      "id": "c-2",
+      "title": "Finance Analytics 101",
+      "summary": "Dashboards, metrics, reporting"
+    },
+    {
+      "id": "c-3",
+      "title": "Product Strategy Mini-MBA",
+      "summary": "Customer discovery, OODA, metrics"
+    },
+    {
+      "id": "99f9fbe2-98ce-4de9-ba73-7a3aa55c893b",
+      "title": "AI Essentials for Financial Analysis",
+      "summary": "Using AI for creative and financial analysis"
+    }
+  ],
+  "completions": []
+}
